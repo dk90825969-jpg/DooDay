@@ -1,5 +1,4 @@
-
-const CACHE_NAME = "dooday-v4";
+const CACHE_NAME = "dooday-v5";
 
 const FILES = [
     "./",
